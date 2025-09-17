@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IB Security Assistant 2025 - Complete Workbook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="flex items-center justify-between">
+                <div class="logo">
+                    <h1>IB SA 2025</h1>
+                    <span class="exam-date">September 29-30, 2025</span>
+                </div>
+                <div class="header-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" id="overallScore">0%</span>
+                        <span class="stat-label">Overall Score</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value" id="questionsAttempted">0</span>
+                        <span class="stat-label">Questions Attempted</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="main-container">
+        <!-- Dashboard View -->
+        <div id="dashboard" class="view active">
+            <div class="container">
+                <div class="welcome-section">
+                    <h2>IB Security Assistant 2025 - Complete Preparation</h2>
+                    <p class="welcome-text">Master all 500 questions across 5 sections. Target: 70+ Score with zero guessing strategy.</p>
+                    
+                    <div class="exam-info-grid">
+                        <div class="info-card">
+                            <h3>Exam Details</h3>
+                            <ul>
+                                <li><strong>Date:</strong> September 29-30, 2025</li>
+                                <li><strong>Duration:</strong> 60 minutes</li>
+                                <li><strong>Questions:</strong> 100 (20 per section)</li>
+                                <li><strong>Negative Marking:</strong> -0.25</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <h3>Strategy</h3>
+                            <ul>
+                                <li><strong>45-second rule:</strong> Skip if stuck</li>
+                                <li><strong>95% confidence:</strong> Only attempt if sure</li>
+                                <li><strong>No guessing:</strong> Leave blank if unsure</li>
+                                <li><strong>Target:</strong> 70+ questions correct</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section Cards -->
+                <div class="sections-grid">
+                    <div class="section-card" data-section="reasoning">
+                        <div class="section-header">
+                            <h3>Reasoning & Logical Aptitude</h3>
+                            <span class="section-target">Target: 18/20</span>
+                        </div>
+                        <div class="section-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="reasoning-attempted">0</span>
+                                <span class="stat-text">Attempted</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="reasoning-correct">0</span>
+                                <span class="stat-text">Correct</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="reasoning-accuracy">0%</span>
+                                <span class="stat-text">Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="section-topics">
+                            <span class="topic-tag">Blood Relations</span>
+                            <span class="topic-tag">Coding-Decoding</span>
+                            <span class="topic-tag">Direction Sense</span>
+                            <span class="topic-tag">Number Series</span>
+                            <span class="topic-tag">Syllogism</span>
+                        </div>
+                        <button class="btn btn--primary btn--full-width section-btn" data-section="reasoning">
+                            Practice Now (100 Questions)
+                        </button>
+                    </div>
+
+                    <div class="section-card" data-section="english">
+                        <div class="section-header">
+                            <h3>English Language</h3>
+                            <span class="section-target">Target: 17/20</span>
+                        </div>
+                        <div class="section-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="english-attempted">0</span>
+                                <span class="stat-text">Attempted</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="english-correct">0</span>
+                                <span class="stat-text">Correct</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="english-accuracy">0%</span>
+                                <span class="stat-text">Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="section-topics">
+                            <span class="topic-tag">Error Spotting</span>
+                            <span class="topic-tag">Vocabulary</span>
+                            <span class="topic-tag">Idioms</span>
+                            <span class="topic-tag">Grammar</span>
+                            <span class="topic-tag">Fill in Blanks</span>
+                        </div>
+                        <button class="btn btn--primary btn--full-width section-btn" data-section="english">
+                            Practice Now (100 Questions)
+                        </button>
+                    </div>
+
+                    <div class="section-card" data-section="general-studies">
+                        <div class="section-header">
+                            <h3>General Studies</h3>
+                            <span class="section-target">Target: 17/20</span>
+                        </div>
+                        <div class="section-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="general-studies-attempted">0</span>
+                                <span class="stat-text">Attempted</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="general-studies-correct">0</span>
+                                <span class="stat-text">Correct</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="general-studies-accuracy">0%</span>
+                                <span class="stat-text">Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="section-topics">
+                            <span class="topic-tag">Polity</span>
+                            <span class="topic-tag">History</span>
+                            <span class="topic-tag">Geography</span>
+                            <span class="topic-tag">Environment</span>
+                            <span class="topic-tag">Culture</span>
+                        </div>
+                        <button class="btn btn--primary btn--full-width section-btn" data-section="general-studies">
+                            Practice Now (100 Questions)
+                        </button>
+                    </div>
+
+                    <div class="section-card" data-section="current-affairs">
+                        <div class="section-header">
+                            <h3>Current Affairs</h3>
+                            <span class="section-target">Target: 15/20</span>
+                        </div>
+                        <div class="section-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="current-affairs-attempted">0</span>
+                                <span class="stat-text">Attempted</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="current-affairs-correct">0</span>
+                                <span class="stat-text">Correct</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="current-affairs-accuracy">0%</span>
+                                <span class="stat-text">Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="section-topics">
+                            <span class="topic-tag">Government Schemes</span>
+                            <span class="topic-tag">Space & Defense</span>
+                            <span class="topic-tag">Awards</span>
+                            <span class="topic-tag">Economy</span>
+                            <span class="topic-tag">Appointments</span>
+                        </div>
+                        <button class="btn btn--primary btn--full-width section-btn" data-section="current-affairs">
+                            Practice Now (100 Questions)
+                        </button>
+                    </div>
+
+                    <div class="section-card" data-section="numerical">
+                        <div class="section-header">
+                            <h3>Numerical Aptitude</h3>
+                            <span class="section-target">Target: 13/20</span>
+                        </div>
+                        <div class="section-stats">
+                            <div class="stat">
+                                <span class="stat-number" id="numerical-attempted">0</span>
+                                <span class="stat-text">Attempted</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="numerical-correct">0</span>
+                                <span class="stat-text">Correct</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" id="numerical-accuracy">0%</span>
+                                <span class="stat-text">Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="section-topics">
+                            <span class="topic-tag">Percentage</span>
+                            <span class="topic-tag">Simple Interest</span>
+                            <span class="topic-tag">Profit & Loss</span>
+                            <span class="topic-tag">Time & Work</span>
+                            <span class="topic-tag">Ratio</span>
+                        </div>
+                        <button class="btn btn--primary btn--full-width section-btn" data-section="numerical">
+                            Practice Now (100 Questions)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <button class="btn btn--secondary" id="mockTestBtn">
+                        Full Mock Test (60 mins)
+                    </button>
+                    <button class="btn btn--outline" id="studyMaterialBtn">
+                        Study Materials
+                    </button>
+                    <button class="btn btn--outline" id="performanceBtn">
+                        Performance Analytics
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Question Practice View -->
+        <div id="questionView" class="view">
+            <div class="container">
+                <div class="question-header">
+                    <div class="flex items-center justify-between">
+                        <div class="question-info">
+                            <span class="current-section">Reasoning & Logical Aptitude</span>
+                            <span class="question-counter">Question <span id="currentQuestionNum">1</span> of <span id="totalQuestions">100</span></span>
+                        </div>
+                        <div class="question-timer">
+                            <span class="timer-label">Time Left:</span>
+                            <span class="timer-value" id="questionTimer">45s</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+
+                <div class="question-container">
+                    <div class="question-card">
+                        <div class="question-type" id="questionType">Blood Relations</div>
+                        <div class="question-text" id="questionText">
+                            Loading question...
+                        </div>
+                        
+                        <div class="options-container" id="optionsContainer">
+                            <!-- Options will be populated by JavaScript -->
+                        </div>
+
+                        <div class="question-actions">
+                            <button class="btn btn--outline" id="skipBtn">Skip Question</button>
+                            <button class="btn btn--primary" id="submitAnswerBtn" disabled>Submit Answer</button>
+                        </div>
+                    </div>
+
+                    <!-- Answer Feedback (hidden by default) -->
+                    <div class="answer-feedback hidden" id="answerFeedback">
+                        <div class="feedback-header">
+                            <span class="feedback-status"></span>
+                            <span class="feedback-score"></span>
+                        </div>
+                        <div class="feedback-content">
+                            <div class="correct-answer">
+                                <strong>Correct Answer:</strong> <span id="correctAnswerText"></span>
+                            </div>
+                            <div class="solution">
+                                <strong>Solution:</strong> <span id="solutionText"></span>
+                            </div>
+                            <div class="trick">
+                                <strong>💡 Quick Trick:</strong> <span id="trickText"></span>
+                            </div>
+                        </div>
+                        <button class="btn btn--primary" id="nextQuestionBtn">Next Question</button>
+                    </div>
+                </div>
+
+                <div class="question-navigation">
+                    <button class="btn btn--outline" id="backToDashboard">← Back to Dashboard</button>
+                    <div class="nav-stats">
+                        <span class="nav-stat">Correct: <span id="navCorrect">0</span></span>
+                        <span class="nav-stat">Attempted: <span id="navAttempted">0</span></span>
+                        <span class="nav-stat">Accuracy: <span id="navAccuracy">0%</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Study Materials View -->
+        <div id="studyMaterials" class="view">
+            <div class="container">
+                <div class="study-header">
+                    <h2>Study Materials & Quick Reference</h2>
+                    <button class="btn btn--outline" id="backFromStudy">← Back to Dashboard</button>
+                </div>
+
+                <div class="study-grid">
+                    <div class="study-card">
+                        <h3>Mathematical Formulas</h3>
+                        <div class="formula-list">
+                            <div class="formula-item">
+                                <strong>Percentage:</strong> x% of y = (x × y)/100
+                            </div>
+                            <div class="formula-item">
+                                <strong>Simple Interest:</strong> SI = (P × R × T)/100
+                            </div>
+                            <div class="formula-item">
+                                <strong>Profit/Loss:</strong> Profit% = [(SP-CP)/CP] × 100
+                            </div>
+                            <div class="formula-item">
+                                <strong>Time & Work:</strong> Combined time = (a×b)/(a+b)
+                            </div>
+                            <div class="formula-item">
+                                <strong>Ratio:</strong> Make common terms equal
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="study-card">
+                        <h3>Current Affairs (Updated Sept 17, 2025)</h3>
+                        <div class="affairs-list">
+                            <div class="affair-item">
+                                <strong>Space:</strong> Chandrayaan-3 landed on Moon's South Pole (Aug 23, 2023)
+                            </div>
+                            <div class="affair-item">
+                                <strong>Awards:</strong> Nobel Peace Prize 2023: Narges Mohammadi
+                            </div>
+                            <div class="affair-item">
+                                <strong>Defense:</strong> Current Army Chief: Gen Upendra Dwivedi (June 2024)
+                            </div>
+                            <div class="affair-item">
+                                <strong>Health:</strong> Poshan Pakhwada 2025: April 8-22, 2025
+                            </div>
+                            <div class="affair-item">
+                                <strong>Space:</strong> NISAR is joint ISRO-NASA mission
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="study-card">
+                        <h3>Time Management Strategy</h3>
+                        <div class="strategy-list">
+                            <div class="strategy-item">
+                                <strong>Reasoning:</strong> 18 minutes → Target 18/20
+                            </div>
+                            <div class="strategy-item">
+                                <strong>English:</strong> 8 minutes → Target 17/20
+                            </div>
+                            <div class="strategy-item">
+                                <strong>General Studies:</strong> 14 minutes → Target 17/20
+                            </div>
+                            <div class="strategy-item">
+                                <strong>Current Affairs:</strong> 10 minutes → Target 15/20
+                            </div>
+                            <div class="strategy-item">
+                                <strong>Numerical:</strong> 10 minutes → Target 13/20
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="study-card">
+                        <h3>Golden Rules</h3>
+                        <div class="rules-list">
+                            <div class="rule-item">
+                                <strong>45-second max rule:</strong> Skip if stuck longer
+                            </div>
+                            <div class="rule-item">
+                                <strong>95% confidence rule:</strong> Only attempt if sure
+                            </div>
+                            <div class="rule-item">
+                                <strong>No guessing:</strong> Leave blank due to negative marking
+                            </div>
+                            <div class="rule-item">
+                                <strong>Skip complex puzzles:</strong> Focus on easy wins
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Analytics View -->
+        <div id="performanceView" class="view">
+            <div class="container">
+                <div class="performance-header">
+                    <h2>Performance Analytics</h2>
+                    <button class="btn btn--outline" id="backFromPerformance">← Back to Dashboard</button>
+                </div>
+
+                <div class="analytics-grid">
+                    <div class="analytics-card">
+                        <h3>Overall Progress</h3>
+                        <div class="progress-chart">
+                            <div class="chart-item">
+                                <span class="chart-label">Total Questions</span>
+                                <div class="chart-bar">
+                                    <div class="chart-fill" style="width: 0%" id="totalProgressBar"></div>
+                                </div>
+                                <span class="chart-value" id="totalProgressValue">0/500</span>
+                            </div>
+                            <div class="chart-item">
+                                <span class="chart-label">Accuracy Rate</span>
+                                <div class="chart-bar">
+                                    <div class="chart-fill" style="width: 0%" id="accuracyProgressBar"></div>
+                                </div>
+                                <span class="chart-value" id="accuracyProgressValue">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Section-wise Performance</h3>
+                        <div class="section-performance" id="sectionPerformance">
+                            <!-- Will be populated by JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="analytics-card">
+                        <h3>Target vs Current</h3>
+                        <div class="target-comparison">
+                            <div class="target-item">
+                                <span class="target-label">Target Score:</span>
+                                <span class="target-value">70+ questions</span>
+                            </div>
+                            <div class="target-item">
+                                <span class="target-label">Current Projection:</span>
+                                <span class="target-value" id="currentProjection">0 questions</span>
+                            </div>
+                            <div class="target-item">
+                                <span class="target-label">Status:</span>
+                                <span class="target-status" id="targetStatus">Keep practicing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 IB Security Assistant Preparation. Target: 70+ Score with Zero Guessing Strategy.</p>
+            <a href="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/568bd9c64bd1eb539d17d36e6cc6f4b3/47676d0f-8278-4e07-b3b2-27ad5feeedae/pdf_bb3387ab.pdf" target="_blank" class="btn btn--sm btn--outline">Download PDF Workbook</a>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
